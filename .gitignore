@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+video/
+*.mp4
+*.zip
+.env
+~$*.xlsx
