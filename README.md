@@ -91,9 +91,8 @@ This project demonstrates the practical application of Python, statistical analy
 
 ## Academic Context
 
--Developed as part of the Programming for Data Science
--module during my MSc Data Science at the
--University of Birmingham Dubai.
+Developed as part of the Programming for Data Science module during my MSc Data Science at the
+University of Birmingham Dubai.
 
 ## Project Status
 
